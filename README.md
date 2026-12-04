@@ -64,5 +64,3 @@ SAVORIA-Restaurant-Website/
 This project is developed as a frontend website. The contact form uses client-side validation, and the order buttons display interactive messages. No backend, database or real payment processing is implemented.
 
 ---
-
-⭐ If you like this project, consider giving it a star!
