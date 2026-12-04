@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact Us | SAVORIA</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo"> SAVORIA<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <a href="menu.html" class="nav-btn">Explore Menu</a>
+      </nav>
+    </header>
+
+    <!-- CONTACT BANNER -->
+    <section class="contact-banner">
+      <div class="contact-banner-content">
+        <p class="subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+        <h1>Get In <span>Touch</span></h1>
+
+        <p>Have a question or planning a visit? We'd love to hear from you.</p>
+
+        <div class="contact-breadcrumb">
+          <a href="index.html">Home</a>
+          <span> / Contact Us</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-intro">
+      <p class="subtitle">LET'S CONNECT</p>
+
+      <h2>We're Here For You</h2>
+
+      <p>
+        Whether you have a question, feedback or simply want to say hello, feel
+        free to reach out to us.
+      </p>
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-info-section">
+      <div class="contact-info-container">
+        <div class="contact-info-card">
+          <div class="contact-info-icon">01</div>
+
+          <h3>Visit Us</h3>
+
+          <p>
+            123 Food Street,<br />
+            Bandra West, Mumbai,<br />
+            Maharashtra, India.
+          </p>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="contact-info-icon">02</div>
+
+          <h3>Call Us</h3>
+
+          <p>
+            +91 98765 43210<br />
+            Monday - Sunday<br />
+            10 AM - 11 PM
+          </p>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="contact-info-icon">03</div>
+
+          <h3>Email Us</h3>
+
+          <p>
+            hello@savoria.com<br />
+            We would love to<br />
+            hear from you.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="contact-form-section">
+      <div class="contact-form-wrapper">
+        <!-- FORM LEFT CONTENT -->
+        <div class="contact-form-content">
+          <p class="subtitle">SEND US A MESSAGE</p>
+
+          <h2>Let's Start a <span>Conversation</span></h2>
+
+          <p>
+            Your thoughts and feedback matter to us. Fill out the form and let
+            us know how we can help.
+          </p>
+
+          <div class="form-decoration">
+            <span>SAVORIA.</span>
+            <p>Crafting unforgettable dining experiences.</p>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-box">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                required
+              />
+
+              <small class="error-message" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+              />
+
+              <small class="error-message" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                required
+              />
+
+              <small class="error-message" id="phoneError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+
+              <small class="error-message" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message →</button>
+
+            <p id="successMessage" class="success-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPENING HOURS -->
+    <section class="contact-hours">
+      <p class="subtitle">PLAN YOUR VISIT</p>
+
+      <h2>Our Opening <span>Hours</span></h2>
+
+      <div class="hours-box">
+        <div>
+          <span>Monday - Friday</span>
+          <strong>11:00 AM - 11:00 PM</strong>
+        </div>
+
+        <div>
+          <span>Saturday</span>
+          <strong>10:00 AM - 11:30 PM</strong>
+        </div>
+
+        <div>
+          <span>Sunday</span>
+          <strong>10:00 AM - 12:00 AM</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <h2>SAVORIA<span>.</span></h2>
+
+      <p>Crafting unforgettable dining experiences.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <p class="copyright">© 2026 SAVORIA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
