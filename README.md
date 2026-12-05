@@ -13,8 +13,6 @@ SAVORIA is a frontend restaurant website developed using HTML5, CSS3 and JavaScr
 - **Menu Page:** Food categories, dish descriptions, images, prices and interactive Order Now buttons.
 - **Gallery Page:** Visual collection of food and restaurant images.
 - **Contact Page:** Restaurant contact information and a contact form with client-side validation.
-- **Responsive Design:** Layout adapted for desktop, tablet and mobile screens.
-- **Interactive Elements:** Hover effects, navigation links, order alerts and form validation.
 
 ## 🛠️ Technologies Used
 
@@ -22,13 +20,6 @@ SAVORIA is a frontend restaurant website developed using HTML5, CSS3 and JavaScr
 - CSS3 – Styling, layouts and responsive design
 - JavaScript – Interactive functionality and form validation
 - Google Fonts – Playfair Display and Poppins
-
-## 🎨 Design Theme
-
-- Dark Chocolate: `#2B211D`
-- Warm Cream: `#F8F3EA`
-- Terracotta: `#C66B45`
-- Fonts: Playfair Display and Poppins
 
 ## 📂 Project Structure
 
